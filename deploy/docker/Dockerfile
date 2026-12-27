@@ -2,7 +2,7 @@
 # for example: docker build -f deploy/docker/Dockerfile --build-arg TARGET=services/gateway .
 # Both images are pinned by digest; Dependabot proposes updates (.github/dependabot.yml).
 # The Go patch release matches the toolchain line of go.mod.
-FROM golang:1.27.3@sha256:e519d3b0a5b285e5aa53ab9eef02bc6bbb9cb04608389b743a136a9ce75f0d1e AS build
+FROM golang:1.27.5@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a AS build
 WORKDIR /src
 COPY go.mod go.sum* ./
 RUN go mod download
